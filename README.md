@@ -62,10 +62,9 @@ Downtime monitor started. Press Ctrl+C to stop.
 
 ## Demo
 
-### Telemetry being generated
+### Telemetry being generated:
+<img width="719" height="409" alt="telemetry png" src="https://github.com/user-attachments/assets/a1fd885e-09be-4c2a-a4f1-8deff003f88f" />
 
-<!-- Drag the t<img width="719" height="409" alt="telemetry png" src="https://github.com/user-attachments/assets/9f2d74f7-ead0-4f5a-b609-33acfca226fb" />
-elemetry screenshot here -->
 
 ### Data stored in InfluxDB
 
