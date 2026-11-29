@@ -1,0 +1,20 @@
+# Secrets / keys
+influxdata-archive.key
+influx_env.sh
+*.key
+*.pem
+.env
+
+# Python
+_pycache_/
+*.pyc
+venv/
+.venv/
+
+# InfluxDB data and logs
+*.db
+*.log
+
+# Editor / OS
+.vscode/
+.DS_Store
