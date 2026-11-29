@@ -68,15 +68,17 @@ Downtime monitor started. Press Ctrl+C to stop.
 
 ### Data stored in InfluxDB
 
-<!-- Drag the InfluxDB Data Explorer screenshot here -->
+<img width="933" height="430" alt="database-1" src="https://github.com/user-attachments/assets/3612b294-481b-4989-b5e3-a41b2cb4f201" />
+ Drag the InfluxDB Data Explorer screenshot here -->
 
 ### Downtime detected by the monitor
 
+<img width="617" height="244" alt="moniter png" src="https://github.com/user-attachments/assets/74d8b8c6-7d13-4fd7-9c94-1e1ed5e05150" />
 <!-- Drag the monitor output screenshot here -->
 
 ### Alert received on the webhook
+<img width="863" height="146" alt="alert png" src="https://github.com/user-attachments/assets/1d3b9bb0-ac67-496d-99e5-674354bc2ba1" />
 
-<!-- Drag the webhook alert screenshot here -->
 
 ## Project structure
 
