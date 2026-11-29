@@ -1,5 +1,7 @@
 # Manufacturing Telemetry and Downtime Alerts
 
+
+
 ![Python](https://img.shields.io/badge/python-3.10+-blue)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-2.x-purple)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -62,7 +64,8 @@ Downtime monitor started. Press Ctrl+C to stop.
 
 ### Telemetry being generated
 
-<!-- Drag the telemetry screenshot here -->
+<!-- Drag the t<img width="719" height="409" alt="telemetry png" src="https://github.com/user-attachments/assets/9f2d74f7-ead0-4f5a-b609-33acfca226fb" />
+elemetry screenshot here -->
 
 ### Data stored in InfluxDB
 
