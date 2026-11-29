@@ -24,10 +24,10 @@ flowchart LR
 
 | Piece | Job |
 |---|---|
-| src/equipment.py | Simulates press-01, lathe-02, welder-03. Each reading has a 10% chance of being "down". |
+| equipment.py | Simulates press-01, lathe-02, welder-03. Each reading has a 10% chance of being "down". |
 | InfluxDB 2.x | Stores the time-series data in the manufacturing bucket. |
-| src/downtime_monitor.py | Asks InfluxDB for the newest status per machine and decides if there is a problem. |
-| src/alert_webhook.py | Sends the alert message as JSON to any webhook URL. |
+| downtime_monitor.py | Asks InfluxDB for the newest status per machine and decides if there is a problem. |
+| alert_webhook.py | Sends the alert message as JSON to any webhook URL. |
 
 ### What is telemetry?
 
@@ -61,35 +61,33 @@ Downtime monitor started. Press Ctrl+C to stop.
 ## Demo
 
 ### Telemetry being generated
-![Telemetry output](docs/telemetry.png)
+
+<!-- Drag the telemetry screenshot here -->
 
 ### Data stored in InfluxDB
-![InfluxDB Data Explorer](docs/influx-ui.png)
+
+<!-- Drag the InfluxDB Data Explorer screenshot here -->
 
 ### Downtime detected by the monitor
-![Downtime monitor output](docs/monitor.png)
+
+<!-- Drag the monitor output screenshot here -->
 
 ### Alert received on the webhook
-![Webhook alert](docs/alert.png)
+
+<!-- Drag the webhook alert screenshot here -->
 
 ## Project structure
 
 text
-manufacturing-telemetry-downtime-alerts/
+influx-downtime-monitor/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
 ├── requirements.txt
 ├── influx_env.example.sh      # copy to influx_env.sh and fill in
-├── docs/                      # screenshots used in this README
-├── src/
-│   ├── equipment.py
-│   ├── downtime_monitor.py
-│   └── alert_webhook.py
-└── explained/                 # read-only copies with a comment above every part
-    ├── equipment_explained.py
-    ├── downtime_monitor_explained.py
-    └── alert_webhook_explained.py
+├── equipment.py
+├── downtime_monitor.py
+└── alert_webhook.py
 
 
 ## Quick start (Ubuntu 22.04)
@@ -117,8 +115,8 @@ Copy the token value from the output. *It is shown only once.*
 ### 3. Get the code and install packages
 
 bash
-git clone https://github.com/YOUR_USERNAME/manufacturing-telemetry-downtime-alerts.git
-cd manufacturing-telemetry-downtime-alerts
+git clone https://github.com/farhadalizahid/influx-downtime-monitor.git
+cd influx-downtime-monitor
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
@@ -138,13 +136,11 @@ source influx_env.sh
 
 bash
 # Terminal 1
-cd src
 python3 equipment.py
 
 
 bash
-# Terminal 2 (activate the venv and run: source ../influx_env.sh)
-cd src
+# Terminal 2 (activate the venv and run: source influx_env.sh)
 python3 downtime_monitor.py
 
 
@@ -154,7 +150,6 @@ your webhook page.
 ### Test the webhook on its own
 
 bash
-cd src
 python3 -c "import alert_webhook; alert_webhook.send_alert('test alert')"
 
 
